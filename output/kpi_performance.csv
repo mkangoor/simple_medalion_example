@@ -1,0 +1,11 @@
+kpi_name,warehouse_id,user_id,date,target_time_hours,actual_time_hours,kpi_value
+worker_packing,DC01,USER8,2021-11-02,1.24,0.98,1.27
+worker_packing,DC01,USER23,2021-11-02,1.21,0.97,1.24
+worker_packing,DC01,USER20,2021-11-02,0.57,0.68,0.84
+worker_packing,DC01,USER25,2021-11-02,0.69,0.96,0.72
+worker_packing,DC01,USER27,2021-11-02,0.65,0.94,0.7
+worker_packing,DC01,USER22,2021-11-02,0.66,0.96,0.69
+worker_packing,DC01,USER13,2021-11-02,0.61,0.98,0.62
+worker_packing,DC01,USER6,2021-11-02,0.5,0.93,0.54
+worker_packing,DC01,USER24,2021-11-02,0.11,0.92,0.12
+worker_packing,DC01,USER28,2021-11-02,0.11,0.97,0.11
